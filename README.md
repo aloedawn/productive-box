@@ -16,7 +16,7 @@
 
 <p align="center">
    <img src="https://img.shields.io/badge/language-typescript-blue?style"/>
-   <img src="https://img.shields.io/github/license/maxam2017/productive-box"/>
+   <img src="https://img.shields.io/badge/License-MITNC--1.0-red"/>
    <img src="https://img.shields.io/github/stars/maxam2017/productive-box"/>
    <img src="https://img.shields.io/github/forks/maxam2017/productive-box"/>
 </p>
@@ -70,3 +70,9 @@ This project uses GitHub graphQL API to get the commit histories and write into 
 1. Go to the "Actions" tab on your fork
 1. Select the "Update gist" workflow
 1. Click the "Run workflow" button
+
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for third-party and upstream exclusions.

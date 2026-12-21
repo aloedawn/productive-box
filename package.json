@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "description": "Are you an early 🐤 or a night 🦉? Let's check out in gist",
   "author": "maxam2017",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "preinstall": "./preinstall.sh",
